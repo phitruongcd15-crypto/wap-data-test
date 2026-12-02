@@ -1,1 +1,550 @@
-{"ghi_chu":"DU LIEU GIA de thu nghiem, khong phai so lieu that","schema":1,"ngay_xuat":"2026-12-02","ky":{"ngay":"2026-12-01","thang":"2026-12"},"files":[{"path":"master_1601.csv","sieu_thi":"1601","dong":3,"cot":["sieu_thi","mch2","mch3","mch4","mch5","nsx","brand","article","ten","dt","lai","sl","ton","cho_giao","huy_code2","huy_code4","huy_noclaim","huy_total"]}]}
+{
+ "v": 1,
+ "tao_luc": "2026-12-02T13:20:43+07:00",
+ "phien_ban_dashboard": "3.82",
+ "du_lieu_den": "2026-12-01",
+ "don_vi": "VND (số nguyên, trừ số lượng)",
+ "dinh_dang": "CSV UTF-8 KHÔNG có BOM, phân cách dấu phẩy, dòng đầu là tên cột, ô trống = không có dữ liệu",
+ "so_sieu_thi": 17,
+ "tong_so_dong_master": 47712,
+ "files": [
+  {
+   "ten": "1530.csv",
+   "loai": "master_article",
+   "ma_st": "1530",
+   "so_dong": 2723,
+   "dung_luong_byte": 789282
+  },
+  {
+   "ten": "1532.csv",
+   "loai": "master_article",
+   "ma_st": "1532",
+   "so_dong": 5421,
+   "dung_luong_byte": 1594489
+  },
+  {
+   "ten": "1542.csv",
+   "loai": "master_article",
+   "ma_st": "1542",
+   "so_dong": 3938,
+   "dung_luong_byte": 1145696
+  },
+  {
+   "ten": "1553.csv",
+   "loai": "master_article",
+   "ma_st": "1553",
+   "so_dong": 3344,
+   "dung_luong_byte": 1012736
+  },
+  {
+   "ten": "1564.csv",
+   "loai": "master_article",
+   "ma_st": "1564",
+   "so_dong": 2810,
+   "dung_luong_byte": 825548
+  },
+  {
+   "ten": "1569.csv",
+   "loai": "master_article",
+   "ma_st": "1569",
+   "so_dong": 2889,
+   "dung_luong_byte": 848278
+  },
+  {
+   "ten": "1588.csv",
+   "loai": "master_article",
+   "ma_st": "1588",
+   "so_dong": 3596,
+   "dung_luong_byte": 1050223
+  },
+  {
+   "ten": "1594.csv",
+   "loai": "master_article",
+   "ma_st": "1594",
+   "so_dong": 2128,
+   "dung_luong_byte": 614084
+  },
+  {
+   "ten": "1601.csv",
+   "loai": "master_article",
+   "ma_st": "1601",
+   "so_dong": 3202,
+   "dung_luong_byte": 949686
+  },
+  {
+   "ten": "1609.csv",
+   "loai": "master_article",
+   "ma_st": "1609",
+   "so_dong": 2531,
+   "dung_luong_byte": 735967
+  },
+  {
+   "ten": "1610.csv",
+   "loai": "master_article",
+   "ma_st": "1610",
+   "so_dong": 1555,
+   "dung_luong_byte": 459674
+  },
+  {
+   "ten": "1611.csv",
+   "loai": "master_article",
+   "ma_st": "1611",
+   "so_dong": 2429,
+   "dung_luong_byte": 715270
+  },
+  {
+   "ten": "1648.csv",
+   "loai": "master_article",
+   "ma_st": "1648",
+   "so_dong": 2136,
+   "dung_luong_byte": 626831
+  },
+  {
+   "ten": "1649.csv",
+   "loai": "master_article",
+   "ma_st": "1649",
+   "so_dong": 2374,
+   "dung_luong_byte": 697425
+  },
+  {
+   "ten": "1656.csv",
+   "loai": "master_article",
+   "ma_st": "1656",
+   "so_dong": 3078,
+   "dung_luong_byte": 938099
+  },
+  {
+   "ten": "1676.csv",
+   "loai": "master_article",
+   "ma_st": "1676",
+   "so_dong": 1999,
+   "dung_luong_byte": 589998
+  },
+  {
+   "ten": "1695.csv",
+   "loai": "master_article",
+   "ma_st": "1695",
+   "so_dong": 1559,
+   "dung_luong_byte": 451736
+  },
+  {
+   "ten": "bill.csv",
+   "loai": "bill",
+   "ma_st": null,
+   "so_dong": 1235,
+   "dung_luong_byte": 153191
+  }
+ ],
+ "ky": {
+  "ngay_moi_nhat": {
+   "ngay": "2026-12-01",
+   "cung_ngay_nam_truoc": "2025-12-01"
+  },
+  "thang_nay": {
+   "tu": "2026-12-01",
+   "den": "2026-12-01",
+   "tu_ly": "2025-12-01",
+   "den_ly": "2025-12-01",
+   "ghi_chu": "kỳ của file SLL đang nạp trong dashboard; có thể mới chỉ vài ngày đầu tháng"
+  },
+  "thang_truoc": {
+   "ghi_chu": "KHÔNG có số cấp Article (file SLL chỉ giữ 1 kỳ); chỉ có bill.csv và summary.json theo MCH3"
+  },
+  "bill": {
+   "ngay_moi_nhat": {
+    "tu": "2026-12-01",
+    "den": "2026-12-01",
+    "so_ngay": 1,
+    "tu_ly": "2025-12-01",
+    "den_ly": "2025-12-01"
+   },
+   "thang_nay": {
+    "tu": "2026-12-01",
+    "den": "2026-12-01",
+    "so_ngay": 1,
+    "tu_ly": "2025-12-01",
+    "den_ly": "2025-12-01"
+   },
+   "thang_truoc": {
+    "tu": "2026-11-01",
+    "den": "2026-11-30",
+    "so_ngay": 30,
+    "tu_ly": "2025-11-01",
+    "den_ly": "2025-11-30"
+   }
+  }
+ },
+ "phu": {
+  "dong_them_chi_vi_co_huy": 265,
+  "ton_gia_tri_tong_MB52": 133844002000,
+  "ton_gia_tri_trong_file": 33155225000,
+  "ton_phu_pct": 24.8,
+  "huy_gia_tri_tong": 60203325,
+  "huy_gia_tri_trong_file": 60203325,
+  "huy_phu_pct": 100,
+  "ghi_chu": "Master gồm Article có doanh số (kỳ hoặc cùng kỳ) hoặc có hủy. Article chỉ có tồn kho, không bán, không hủy thì KHÔNG có trong file (ton_phu_pct cho biết phần tồn được phủ)."
+ },
+ "kho": {
+  "ton_file": "MB52_02.12.2026_08h58.xlsx",
+  "ton_luc": "2026-12-02 · nạp 10:03:41 2/12/2026",
+  "cho_giao": "chưa nạp trong ngày xuất → cột cho_giao_sl trống"
+ },
+ "huy": {
+  "file": "Hàng hủy chi tiết 01.12_02.12.2026_09h02.xlsx",
+  "tu": "2026-12-01",
+  "den": "2026-12-01",
+  "ghi_chu": "huy_thang* và huy_rc2 / rc4 / noclaim lấy từ file hủy chi tiết (cấp Article); huy_ngay* lấy từ hủy ngày mới nhất. Ô 0 = Article không hủy, ô trống = chưa nạp file hủy"
+ },
+ "cot_master": [
+  {
+   "ten": "ma_st",
+   "y_nghia": "mã siêu thị",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "ten_st",
+   "y_nghia": "tên siêu thị",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "mch2_ma",
+   "y_nghia": "mã MCH2",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "mch2",
+   "y_nghia": "tên MCH2",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "mch3_ma",
+   "y_nghia": "mã MCH3",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "mch3",
+   "y_nghia": "tên MCH3",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "mch4_ma",
+   "y_nghia": "mã MCH4",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "mch4",
+   "y_nghia": "tên MCH4",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "mch5_ma",
+   "y_nghia": "mã MCH5",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "mch5",
+   "y_nghia": "tên MCH5",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "nsx",
+   "y_nghia": "nhà sản xuất",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "brand",
+   "y_nghia": "brand",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "ma_article",
+   "y_nghia": "mã Article",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "ten_article",
+   "y_nghia": "tên Article",
+   "nhom": "định danh",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "dt_ngay",
+   "y_nghia": "doanh số ngày mới nhất = POS + B2B + SLL (đ)",
+   "nhom": "ngày mới nhất",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "lai_gop_ngay",
+   "y_nghia": "lãi gộp ngày mới nhất (đ), theo file SLL ngày",
+   "nhom": "ngày mới nhất",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "km_ngay",
+   "y_nghia": "doanh số khuyến mại ngày mới nhất (đ)",
+   "nhom": "ngày mới nhất",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "sl_ngay",
+   "y_nghia": "số lượng bán ngày mới nhất",
+   "nhom": "ngày mới nhất",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "dt_ngay_ly",
+   "y_nghia": "doanh số cùng ngày/tháng năm trước (đ)",
+   "nhom": "cùng kỳ ngày",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "km_ngay_ly",
+   "y_nghia": "khuyến mại cùng ngày/tháng năm trước (đ)",
+   "nhom": "cùng kỳ ngày",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "sl_ngay_ly",
+   "y_nghia": "số lượng cùng ngày/tháng năm trước",
+   "nhom": "cùng kỳ ngày",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "lai_gop_ngay_ly",
+   "y_nghia": "lãi gộp cùng ngày năm trước — KHÔNG có nguồn, luôn trống",
+   "nhom": "cùng kỳ ngày",
+   "co_du_lieu": false
+  },
+  {
+   "ten": "dt_thang",
+   "y_nghia": "doanh số tháng này lũy kế (kỳ file SLL đang nạp, xem index.json › ky.thang_nay) (đ)",
+   "nhom": "tháng này",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "km_thang",
+   "y_nghia": "khuyến mại tháng này lũy kế (đ)",
+   "nhom": "tháng này",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "sl_thang",
+   "y_nghia": "số lượng tháng này lũy kế",
+   "nhom": "tháng này",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "lai_gop_thang",
+   "y_nghia": "lãi gộp tháng này lũy kế cấp Article — KHÔNG có nguồn, luôn trống",
+   "nhom": "tháng này",
+   "co_du_lieu": false
+  },
+  {
+   "ten": "dt_thang_ly",
+   "y_nghia": "doanh số cùng kỳ năm trước của tháng này lũy kế (cùng ngày/tháng) (đ)",
+   "nhom": "cùng kỳ tháng",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "km_thang_ly",
+   "y_nghia": "khuyến mại cùng kỳ năm trước (đ)",
+   "nhom": "cùng kỳ tháng",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "sl_thang_ly",
+   "y_nghia": "số lượng cùng kỳ năm trước",
+   "nhom": "cùng kỳ tháng",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "lai_gop_thang_ly",
+   "y_nghia": "lãi gộp cùng kỳ năm trước cấp Article — KHÔNG có nguồn, luôn trống",
+   "nhom": "cùng kỳ tháng",
+   "co_du_lieu": false
+  },
+  {
+   "ten": "dt_thang_truoc",
+   "y_nghia": "doanh số tháng trước cấp Article — KHÔNG có nguồn, luôn trống",
+   "nhom": "tháng trước",
+   "co_du_lieu": false
+  },
+  {
+   "ten": "lai_gop_thang_truoc",
+   "y_nghia": "lãi gộp tháng trước cấp Article — KHÔNG có nguồn, luôn trống",
+   "nhom": "tháng trước",
+   "co_du_lieu": false
+  },
+  {
+   "ten": "km_thang_truoc",
+   "y_nghia": "khuyến mại tháng trước cấp Article — KHÔNG có nguồn, luôn trống",
+   "nhom": "tháng trước",
+   "co_du_lieu": false
+  },
+  {
+   "ten": "sl_thang_truoc",
+   "y_nghia": "số lượng tháng trước cấp Article — KHÔNG có nguồn, luôn trống",
+   "nhom": "tháng trước",
+   "co_du_lieu": false
+  },
+  {
+   "ten": "ton_sl",
+   "y_nghia": "tồn kho số lượng (MB52, thời điểm ghi ở index.json › kho.ton_luc); trống nếu Article không có trong MB52",
+   "nhom": "kho",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "ton_gia_tri",
+   "y_nghia": "tồn kho giá trị (đ)",
+   "nhom": "kho",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "cho_giao_sl",
+   "y_nghia": "chờ giao số lượng (ZRT107/ME2N nạp TRONG NGÀY xuất; không lưu trong file nên thường trống)",
+   "nhom": "kho",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "huy_ngay",
+   "y_nghia": "giá trị hủy ngày mới nhất (đ), tổng các loại",
+   "nhom": "hủy",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "huy_ngay_sl",
+   "y_nghia": "số lượng hủy ngày mới nhất",
+   "nhom": "hủy",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "huy_thang",
+   "y_nghia": "TỔNG giá trị hủy (đ) của kỳ file hủy chi tiết đang nạp (index.json › huy.tu → huy.den)",
+   "nhom": "hủy",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "huy_thang_sl",
+   "y_nghia": "tổng số lượng hủy của kỳ file hủy chi tiết",
+   "nhom": "hủy",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "huy_rc2",
+   "y_nghia": "giá trị hủy Reason Code 2 = hủy hàng hỏng (Hỏng hủy + No claim kém CL + No claim thiếu TLĐM) (đ)",
+   "nhom": "hủy",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "huy_rc4",
+   "y_nghia": "giá trị hủy Reason Code 4 = hủy làm khuyến mại (đ)",
+   "nhom": "hủy",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "huy_noclaim_kem",
+   "y_nghia": "giá trị hủy No claim hàng kém chất lượng (đ)",
+   "nhom": "hủy",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "huy_noclaim_thieu",
+   "y_nghia": "giá trị hủy No claim thiếu TLĐM (đ)",
+   "nhom": "hủy",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "co_ly_ngay",
+   "y_nghia": "1 = có số cùng ngày năm trước (đã nạp N-1 của ngày mới nhất), 0 = chưa có",
+   "nhom": "cờ",
+   "co_du_lieu": true
+  },
+  {
+   "ten": "co_ly_thang",
+   "y_nghia": "1 = có số cùng kỳ năm trước của tháng này lũy kế, 0 = chưa có",
+   "nhom": "cờ",
+   "co_du_lieu": true
+  }
+ ],
+ "cot_bill": [
+  {
+   "ten": "ky",
+   "y_nghia": "ngay_moi_nhat | thang_nay | thang_truoc"
+  },
+  {
+   "ten": "tu",
+   "y_nghia": "từ ngày (yyyy-mm-dd)"
+  },
+  {
+   "ten": "den",
+   "y_nghia": "đến ngày"
+  },
+  {
+   "ten": "ma_st",
+   "y_nghia": "mã siêu thị"
+  },
+  {
+   "ten": "ten_st",
+   "y_nghia": "tên siêu thị"
+  },
+  {
+   "ten": "mch2_ma",
+   "y_nghia": "mã MCH2"
+  },
+  {
+   "ten": "mch2",
+   "y_nghia": "tên MCH2"
+  },
+  {
+   "ten": "mch3_ma",
+   "y_nghia": "mã MCH3, hoặc TONG = tổng bill của cả siêu thị"
+  },
+  {
+   "ten": "mch3",
+   "y_nghia": "tên MCH3 (TONG = cả siêu thị)"
+  },
+  {
+   "ten": "bill",
+   "y_nghia": "số bill của kỳ = cộng số bill từng ngày của nhóm đó"
+  },
+  {
+   "ten": "bill_ly",
+   "y_nghia": "số bill cùng kỳ năm trước (cùng ngày/tháng)"
+  },
+  {
+   "ten": "du_ngay",
+   "y_nghia": "1 = kỳ này đủ số ngày bill, 0 = thiếu ngày"
+  },
+  {
+   "ten": "du_ngay_ly",
+   "y_nghia": "1 = cùng kỳ năm trước đủ số ngày bill, 0 = thiếu (khi đó bill_ly chỉ là phần có)"
+  }
+ ],
+ "cot_khong_co_nguon": [
+  "lai_gop_ngay_ly",
+  "lai_gop_thang",
+  "lai_gop_thang_ly",
+  "dt_thang_truoc",
+  "lai_gop_thang_truoc",
+  "km_thang_truoc",
+  "sl_thang_truoc"
+ ],
+ "ghi_chu": [
+  "Bill KHÔNG cộng dồn được từ Article lên MCH3 hay lên siêu thị (một bill có nhiều mặt hàng) nên bill.csv tính riêng từng nhóm; dòng mch3_ma = TONG là tổng bill thật của siêu thị, không bằng tổng các MCH3.",
+  "Cùng kỳ năm trước = cùng ngày/tháng. dt = POS + B2B + SLL.",
+  "File mới là bộ riêng, không thay summary.json."
+ ]
+}
